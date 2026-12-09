@@ -40,9 +40,10 @@ a{color:var(--vert)}
 .hero .date{font-family:var(--script);font-weight:700;font-size:clamp(3rem,10vw,4.6rem);color:var(--vert)}
 .hero .lieu{font-family:var(--script);font-weight:700;font-size:clamp(2.4rem,8vw,3.2rem);line-height:1.1;margin-top:.4rem;color:var(--vert)}
 .hero .nav{margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center}
-.coin{position:absolute;width:clamp(120px,26vw,240px);height:auto;pointer-events:none}
-.coin.tl{top:-1rem;left:-1.5rem}.coin.tr{top:-1rem;right:-1.5rem;transform:scaleX(-1)}
-.coin.bl{bottom:-1rem;left:-1.5rem;transform:scaleY(-1)}.coin.br{bottom:-1rem;right:-1.5rem;transform:scale(-1,-1)}
+.coin{position:fixed;z-index:0;width:clamp(90px,22vw,210px);height:auto;pointer-events:none}
+.coin.tl{top:14px;left:14px}.coin.tr{top:14px;right:14px;transform:scaleX(-1)}
+.coin.bl{bottom:14px;left:14px;transform:scaleY(-1)}.coin.br{bottom:14px;right:14px;transform:scale(-1,-1)}
+main,footer{position:relative;z-index:1}
 
 .btn{font:inherit;font-size:1.15rem;font-weight:600;color:var(--ivoire);background:var(--vert);border:1px solid var(--vert);padding:.55rem 1.6rem;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:var(--vert-fonce)}
@@ -90,13 +91,15 @@ footer .sig{font-family:var(--script);font-weight:700;font-size:3rem;color:var(-
 </head>
 <body>
 <div class="cadre" aria-hidden="true"></div>
+<div class="coins" aria-hidden="true">
+  <img class="coin tl" src="coin.png" alt="" width="700" height="492">
+  <img class="coin tr" src="coin.png" alt="" width="700" height="492">
+  <img class="coin bl" src="coin.png" alt="" width="700" height="492">
+  <img class="coin br" src="coin.png" alt="" width="700" height="492">
+</div>
 
 <main>
   <section class="hero" id="accueil">
-    <img class="coin tl" src="coin.png" alt="" width="700" height="492">
-    <img class="coin tr" src="coin.png" alt="" width="700" height="492">
-    <img class="coin bl" src="coin.png" alt="" width="700" height="492">
-    <img class="coin br" src="coin.png" alt="" width="700" height="492">
     <h1>Julie &amp; Louis</h1>
     <p class="se">se marient</p>
     <p class="date">Samedi 10 juillet 2027</p>
